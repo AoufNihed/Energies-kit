@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/intro-dark.svg">
+  <img src="docs/assets/intro-light.svg" alt="Notes, data, results, references, figures and statements flow into one output: Manuscript" width="100%">
+</picture>
+
 # Energies Kit
 
 **Every section. One writing flow.**
@@ -167,7 +172,7 @@ src/energies_kit_mcp/
 templates/             LaTeX and Word skeletons
 scripts/               fetch_mdpi_templates.py
 tests/                 unit tests, sample draft, MCP smoke test
-docs/                  rule sources with dates
+docs/                  rule sources with dates, README visual and its build script
 ```
 
 </details>
