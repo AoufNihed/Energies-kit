@@ -1,0 +1,18 @@
+[project]
+name = "energies-kit-mcp"
+version = "0.1.0"
+description = "MCP server and checks for writing MDPI Energies manuscripts (abstract, keywords, back matter, references, house style, gap markers). Standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+energies-kit-mcp = "energies_kit_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/energies_kit_mcp"]

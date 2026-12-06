@@ -1,0 +1,10 @@
+{
+  "name": "energies-kit",
+  "version": "0.1.0",
+  "description": "Write manuscripts for MDPI Energies: section-by-section drafting skills (structure, style, references, figures) and an MCP server that checks abstract, keywords, back matter, references and house style.",
+  "author": {
+    "name": "Energies Kit contributors"
+  },
+  "keywords": ["mdpi", "energies", "academic-writing", "manuscript", "power-systems", "research"],
+  "license": "MIT"
+}

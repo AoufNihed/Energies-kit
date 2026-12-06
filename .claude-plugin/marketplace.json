@@ -1,0 +1,13 @@
+{
+  "name": "energies-kit",
+  "owner": {
+    "name": "Energies Kit contributors"
+  },
+  "plugins": [
+    {
+      "name": "energies-kit",
+      "source": "./",
+      "description": "MDPI Energies writing skills + checking MCP server."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+% Energies-kit skeleton: section order for an MDPI Energies Article.
+% This is NOT the MDPI template. It compiles with the standard article class so you
+% can draft before you download MDPI's files. For submission, move each block into
+% MDPI's template.tex (fetch it with scripts/fetch_mdpi_templates.py, or from
+% https://www.mdpi.com/authors/latex). MDPI's class has its own macros for the
+% front and back matter; paste the text into them.
+%
+% Rules: https://www.mdpi.com/journal/energies/instructions (checked 2026-12-06)
+% Gap markers: [CITE] [DATA] [CHECK]. Remove them all before submission.
+
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{siunitx}       % SI units: \SI{50}{\hertz}, \SI{3.2}{\milli\second}
+\usepackage[numbers,square,sort&compress]{natbib} % [1], [1-3], [1,3]
+\usepackage{hyperref}
+
+\title{Title: concise, specific, no running title}
+\author{Firstname Lastname$^{1}$ and Firstname Lastname$^{2,*}$\\[4pt]
+  \small $^{1}$ Department, Institution, City, Zip code, Country\\
+  \small $^{2}$ Department, Institution, City, Zip code, Country\\
+  \small $^{*}$ Correspondence: [corresponding author e-mail]}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+% About 200 words maximum, ONE paragraph, no headings. In order:
+% background and purpose; methods; main results; main conclusion.
+% Write it last. No result that is not in the main text.
+Background and purpose. Methods. Main results [DATA]. Main conclusion.
+\end{abstract}
+
+\noindent\textit{Keywords:} keyword one; keyword two; keyword three % 3 to 10, semicolons
+
+\section{Introduction}
+% Broad context and why it matters; state of the field with key references;
+% the gap; aim and contributions; last lines: what the paper finds.
+
+\section{Materials and Methods}
+% Replicable detail. Software name and version; code availability.
+% GenAI use beyond grammar/spelling: describe it here.
+
+\section{Results}
+% Only what the data show. Cite every figure and table in order.
+\begin{table}[ht]
+  \centering
+  \caption{Short explanatory title. Caption explains marks such as * and \#.}
+  \label{tab:1}
+  \begin{tabular}{lrr}
+    \toprule
+    Scenario & Delay (ms) & Messages \\
+    \midrule
+    Baseline & [DATA] & [DATA] \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Discussion}
+% Results against earlier studies and hypotheses; limitations; future work.
+% May be merged with Results.
+
+\section{Conclusions}
+% Optional for Articles. No new results.
+
+% ------------------------------------------------------------------ back matter
+% MDPI order for research articles. For Reviews keep at least Author
+% Contributions, Funding, Data Availability, Acknowledgments, Conflicts of Interest.
+
+\section*{Supplementary Materials}
+% Figure S1: title; Table S1: title. Delete if there is none.
+
+\section*{Author Contributions}
+Conceptualization, X.X. and Y.Y.; Methodology, X.X.; Software, X.X.; Validation, X.X.;
+Formal Analysis, X.X.; Investigation, X.X.; Resources, X.X.; Data Curation, X.X.;
+Writing -- Original Draft Preparation, X.X.; Writing -- Review \& Editing, X.X.;
+Visualization, X.X.; Supervision, X.X.; Project Administration, X.X.;
+Funding Acquisition, Y.Y.
+% Keep only the roles each author really had.
+
+\section*{Funding}
+This research received no external funding.
+% or: This research was funded by [name of funder], grant number [xxx].
+
+\section*{Data Availability Statement}
+% Choose the wording that matches your case (see skills/energies-structure).
+[DATA]
+
+\section*{Acknowledgments}
+% If GenAI was used beyond grammar, spelling, punctuation or formatting:
+% During the preparation of this manuscript/study, the author(s) used [tool name,
+% version information] for the purposes of [description of use]. The authors have
+% reviewed and edited the output and take full responsibility for the content of
+% this publication.
+
+\section*{Conflicts of Interest}
+The authors declare no conflicts of interest.
+
+% References: numbered in order of first appearance. With MDPI's template, use its
+% bibliography style; here a manual list keeps the skeleton self-contained.
+\begin{thebibliography}{9}
+\bibitem{ref1} Author, A.B.; Author, C.D. Title of the article. \textit{Abbrev. J. Name}
+  \textbf{Year}, \textit{Volume}, page range. https://doi.org/[CHECK]
+\end{thebibliography}
+
+\end{document}

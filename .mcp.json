@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "energies-kit": {
+      "command": "python",
+      "args": ["-I", "${CLAUDE_PLUGIN_ROOT}/src/energies_kit_mcp/server.py"]
+    }
+  }
+}

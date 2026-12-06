@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
+*.egg-info/
+# official MDPI templates: fetched locally, never redistributed
+templates/word/mdpi/
+templates/latex/mdpi/
+# never commit manuscripts or drafts
+manuscripts/
+*.private.*
